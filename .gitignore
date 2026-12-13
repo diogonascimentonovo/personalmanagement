@@ -1,0 +1,13 @@
+# Arquivos com dados reais ou fontes abertas — NUNCA comitar no repositório público
+prompt.md
+app.private.html
+*.private.*
+lock.mjs
+lock.sh
+
+# Segredos e variáveis de ambiente
+.env
+.env.*
+
+# Sistema
+.DS_Store
